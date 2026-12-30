@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original «جهاتي» icon: a white address book with a person mark,
+     on the app's green. Drawn for this app; no third-party artwork. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Book cover -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,26 h30 a6,6 0 0 1 6,6 v44 a6,6 0 0 1 -6,6 h-30 a4,4 0 0 1 -4,-4 v-48 a4,4 0 0 1 4,-4 z"/>
+    <!-- Spine -->
+    <path
+        android:fillColor="#176B5B"
+        android:pathData="M66,26 h2 a6,6 0 0 1 6,6 v44 a6,6 0 0 1 -6,6 h-2 z"/>
+    <!-- Person: head -->
+    <path
+        android:fillColor="#176B5B"
+        android:pathData="M51,38 m-6.5,0 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0"/>
+    <!-- Person: shoulders -->
+    <path
+        android:fillColor="#176B5B"
+        android:pathData="M40,58 c0,-6 5,-9.5 11,-9.5 s11,3.5 11,9.5 z"/>
+    <!-- Lines -->
+    <path
+        android:fillColor="#9CC9BC"
+        android:pathData="M42,66 h18 a2,2 0 0 1 0,4 h-18 a2,2 0 0 1 0,-4 z"/>
+    <path
+        android:fillColor="#9CC9BC"
+        android:pathData="M45,73 h12 a2,2 0 0 1 0,4 h-12 a2,2 0 0 1 0,-4 z"/>
+</vector>
